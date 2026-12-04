@@ -48,7 +48,7 @@ export default function Dashboard() {
     {
       id: 3,
       title: "I'm still alive",
-      date: "December 3, 2026",
+      date: "Dec 3, 2026",
       content: "Don't worry guys, Mr. tt5myguy here is still alive. I'm working on reviving this. Maybe." 
     },
   ];
