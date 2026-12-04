@@ -45,6 +45,12 @@ export default function Dashboard() {
       date: "Feb 24, 2026",
       content: "The following games have been removed due to incompatibility: A bite at freddy's, bow masters, google fued, buckshot roulette. Please let me know on the discord if you find any other games that are incompatible. (If it crashed)" 
     },
+    {
+      id: 3,
+      title: "I'm still alive",
+      date: "December 3, 2026",
+      content: "Don't worry guys, Mr. tt5myguy here is still alive. I'm working on reviving this. Maybe." 
+    },
   ];
 
   useEffect(() => {
